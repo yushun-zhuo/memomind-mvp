@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "memomind": {
+      "command": "python3",
+      "args": ["-m", "app.mcp_server"],
+      "cwd": "/workspace/memomind-mvp"
+    }
+  }
+}
